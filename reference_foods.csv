@@ -1,0 +1,17 @@
+name,category,energy_kcal,sat_fat_g,sugar_g,sodium_mg,protein_g,fibre_g,fvl_percent,note
+Rolled oats (plain),Cereal,379,1.2,1.0,5,13,10,0,approximate typical values - verify on a real pack
+Whole wheat atta,Flour,340,0.3,1.0,5,12,11,0,approximate typical values - verify on a real pack
+Dalia (broken wheat),Cereal,350,0.3,1.0,5,11,10,0,approximate typical values - verify on a real pack
+Poha (flattened rice),Cereal,350,0.4,0.5,10,7,2,0,approximate typical values - verify on a real pack
+Puffed rice (murmura),Cereal,380,0.2,0.5,30,7,1,0,approximate typical values - verify on a real pack
+Toor dal (dry),Pulses,340,0.5,2.5,20,22,15,100,approximate typical values - verify on a real pack
+Rajma (dry),Pulses,335,0.3,2.0,25,22,15,100,approximate typical values - verify on a real pack
+Roasted chana (unsalted),Pulses snack,370,0.7,2.0,30,20,15,100,approximate typical values - verify on a real pack
+Frozen green peas,Frozen vegetables,80,0.1,5.0,5,5.5,5,100,approximate typical values - verify on a real pack
+Frozen mixed vegetables,Frozen vegetables,65,0.1,3.5,30,3,3.5,100,approximate typical values - verify on a real pack
+Plain dahi (curd) full fat,Dairy,70,2.3,4.0,45,3.5,0,0,approximate typical values - verify on a real pack
+Low-fat plain curd,Dairy,45,0.7,4.5,45,3.5,0,0,approximate typical values - verify on a real pack
+Whole wheat bread,Bread,250,0.8,4.0,450,9,5,0,approximate typical values - verify on a real pack
+White bread,Bread,265,0.9,5.0,480,8,2.5,0,approximate typical values - verify on a real pack
+Muesli with dried fruit,Breakfast cereal,360,1.5,18.0,60,9,8,15,approximate typical values - verify on a real pack
+Sweetened cornflakes,Breakfast cereal,380,0.3,10.0,600,7,2,0,approximate typical values - verify on a real pack
